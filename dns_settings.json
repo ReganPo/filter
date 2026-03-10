@@ -1,0 +1,33 @@
+{
+    "filtering_enabled": true,
+    "categories": {
+        "Education": {
+            "name": "Education",
+            "status": "active"
+        },
+        "Social_media": {
+            "name": "Social Media",
+            "status": "active"
+        },
+        "news": {
+            "name": "News",
+            "status": "active"
+        },
+        "Pornograpy": {
+          "name": "porn",
+          "status": "active"
+        },
+        "Sports": {
+          "name": "sports",
+          "status": "active"
+        },
+        "Movies": {
+          "name": "movies",
+          "status": "active"
+        },
+        "Music": {
+          "name": "music",
+          "status": "active"
+        }
+      }    
+}
